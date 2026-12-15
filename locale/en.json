@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git Save Point",
+    "description": "A beginner-friendly visual Git assistant. After installation a Git Save Point tab appears in the right sidebar; the banner above the composer opens it too. When the agent edits code the banner reports how many files are pending. The panel shows the full file tree with a changed-only filter, inline diffs per file (workarea vs staged), commit history with rollback, and a drafts box that sets your changes aside to restore a clean workspace and brings them back anytime, plus a bottom-left switch between plain-language and Git command modes that are equivalent; the real commands can be previewed before running. Switching on the Settings page saves the global default, while switching on any other page applies only to that page and reverts when you navigate. Destructive actions (revert, rollback, discard) first create a safety snapshot you can restore from Undo rescue, and high-risk actions ask for a plain-language confirmation. The plugin only reads local repository state and runs git commands when you click; no code is uploaded. Turning it off stops the change detection."
+  }
+}

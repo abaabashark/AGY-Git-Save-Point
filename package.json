@@ -1,0 +1,28 @@
+{
+  "name": "agy-git-save-point",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Visual Git assistant plugin for Antigravity (MCP Server + MCP App + Lifecycle Hooks). Ported from dsh-git-save-point.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "deploy": "node src/build.mjs && node src/deploy-local.mjs",
+    "test": "node --test test/agy-*.test.mjs",
+    "test:lib": "node --test test/git-exec.test.cjs test/git-model.test.cjs test/git-graph.test.cjs test/commit-message.test.cjs test/conflict.test.cjs test/conflict-bytes.test.cjs test/intent.test.cjs test/recovery-bytes.test.cjs test/recovery-index.test.cjs test/recovery-list.test.cjs test/recovery-purity.test.cjs test/safety-scan.test.cjs test/save-hooks.test.cjs test/stash-roundtrip.test.cjs test/stash-diff.test.cjs test/service.test.cjs test/hub.test.cjs test/watcher.test.cjs",
+    "test:all": "npm run test:lib && npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.1",
+    "esbuild": "^0.25.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "git-save-point-guard": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./hooks/agent-guard.mjs",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file|run_command|apply_patch|multi_edit|create_file|replace_file_content|multi_replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/agent-guard.mjs",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./hooks/agent-guard.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}

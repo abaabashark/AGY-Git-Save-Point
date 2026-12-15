@@ -1,0 +1,12 @@
+{
+  "name": "agy-git-save-point",
+  "displayName": "Git Save Point",
+  "version": "0.1.0",
+  "description": "Visual Git assistant for Antigravity: automatic pre-edit checkpoints, one-click rollback, AI smart commits, branch time-machine graph, conflict resolution, and stash vault.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Git Save Point 面板查看当前仓库改动",
+    "帮我把当前未提交的改动按目的整理成多笔提交方案",
+    "查看当前仓库的提交历史和最近的安全恢复点"
+  ]
+}
